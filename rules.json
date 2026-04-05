@@ -4,7 +4,7 @@
     "priority": 1,
     "action": {
       "type": "redirect",
-      "redirect": { "url": "https://raw.githubusercontent.com/SmoothDude6969/Horror-t-pack/refs/heads/main/spritesheet.png?token=GHSAT0AAAAAADYATU4SQV6UIWQGZ56PZVK62ORF22A" }
+      "redirect": { "url": "https://raw.githubusercontent.com/Expedition47/Didactic-succosah-14-tu-95m-hell-yeah-war-thunder-goon/refs/heads/main/spritesheet.png" }
     },
     "condition": {
       "urlFilter": "miniblox.io/textures/spritesheet.png",
@@ -16,7 +16,7 @@
     "priority": 1,
     "action": {
       "type": "redirect",
-      "redirect": { "url": "https://raw.githubusercontent.com/SmoothDude6969/Horror-t-pack/refs/heads/main/horror%20bg.jpg?token=GHSAT0AAAAAADYATU4TXEDUJ3HGUE3S3Q2E2ORFZYA" }
+      "redirect": { "url": "https://raw.githubusercontent.com/Expedition47/Didactic-succosah-14-tu-95m-hell-yeah-war-thunder-goon/refs/heads/main/horror%20bg.jpg" }
     },
     "condition": {
       "urlFilter": "assets/default-DKNlYibk.png",
