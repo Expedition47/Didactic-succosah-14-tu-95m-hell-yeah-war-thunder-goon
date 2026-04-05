@@ -1,0 +1,32 @@
+{
+  "name": "Horror T Pack",
+  "version": "1.5",
+  "description": "Changes game file to make a new horror experience",
+  "manifest_version": 3,
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*.miniblox.io/*",
+    "*://*.blockcraft.online/*",
+    "*://*.miniblox.online/*",
+    "*://*.miniblox.org/*",
+    "*://*.crazygames.com/*",
+    "*://*.1001games.com/*",
+    "https://raw.githubusercontent.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

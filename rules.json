@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": { "url": "https://raw.githubusercontent.com/SmoothDude6969/Horror-t-pack/refs/heads/main/spritesheet.png?token=GHSAT0AAAAAADYATU4SQV6UIWQGZ56PZVK62ORF22A" }
+    },
+    "condition": {
+      "urlFilter": "miniblox.io/textures/spritesheet.png",
+      "resourceTypes": ["image"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": { "url": "https://raw.githubusercontent.com/SmoothDude6969/Horror-t-pack/refs/heads/main/horror%20bg.jpg?token=GHSAT0AAAAAADYATU4TXEDUJ3HGUE3S3Q2E2ORFZYA" }
+    },
+    "condition": {
+      "urlFilter": "assets/default-DKNlYibk.png",
+      "resourceTypes": ["image"]
+    }
+  }
+]
